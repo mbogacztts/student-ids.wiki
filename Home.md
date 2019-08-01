@@ -1,0 +1,8 @@
+Welcome to the student-ids wiki!
+
+***
+
+Here we will maintain a list of GitHub ids of the students in the Hartford Java class. This way we will be able to located their GitHub repositories.
+
+### Student GitHub User Names
+1. [Mariusz Bogacz](https://github.com/mbogacztts)
