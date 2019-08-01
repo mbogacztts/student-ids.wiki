@@ -6,3 +6,4 @@ Here we will maintain a list of GitHub ids of the students in the Hartford Java 
 
 ### Student GitHub User Names
 1. [Mariusz Bogacz](https://github.com/mbogacztts)
+2. [Jordan Mor](https://github.com/jordanmor)
