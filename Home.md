@@ -8,7 +8,6 @@ Here we will maintain a list of GitHub ids of the students in the Hartford Java 
 [Mariusz Bogacz](https://github.com/mbogacztts)
 
 ### Student GitHub User Names
-### Student GitHub User Names
 1. ~[Nadia Arcese](https://github.com/)
 2. ~[Erica Bodden](https://github.com/)
 3. ~[Azanae Bonds-Brooks](https://github.com/)
